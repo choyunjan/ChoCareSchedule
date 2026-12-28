@@ -126,10 +126,10 @@ if st.button("🚀 開始產生自動排班表", type="primary"):
         DAILY_REQUIREMENTS = {
             "D2": 3,
             "E2": 3,
-            "N2": 3,
+            "N2": 2,
             "D6": 2,
             "E6": 2,
-            "N6": 2,
+            "N6": 1,
         }
 
         model = cp_model.CpModel()
